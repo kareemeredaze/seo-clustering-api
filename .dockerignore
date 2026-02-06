@@ -1,0 +1,7 @@
+__pycache__
+*.pyc
+.env
+jobs_data/
+.git
+.gitignore
+*.md
